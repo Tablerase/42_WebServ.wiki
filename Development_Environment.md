@@ -2,7 +2,7 @@
 
 ## Tests
 
-### NGINX
+### Config and Comportement compared to NGINX
 
 Use NGINX as a web server to test behaviour and compare with the program because there are both in HTTP 1.1.
 
@@ -14,7 +14,30 @@ docker run --rm -d -p 8080:80 --name nginx nginx
 
 This command will start an NGINX server on port 8080. You can then access the server by visiting `http://localhost:8080` in your web browser.
 
+### HTTP Request/Response
 
+#### Tools
+
+- 🥧 [HTTPie - WebApp to make HTTP request - Great UI](https://httpie.io/app)
+- Browser
+- Postman
+- Curl
+
+#### Curl
+
+You can use the `curl` command to send an HTTP request to the NGINX server. For example, to send a `GET` request to the server, you can use the following command:
+
+```bash
+curl http://localhost:8080
+```
+
+##### Add headers
+
+You can add headers to the request using the `-H` flag. For example, to send a `GET` request with a custom `User-Agent` header, you can use the following command:
+
+```bash
+curl -H "host: example.com" http://localhost:8080
+```
 
 ## Allowed Functions
 

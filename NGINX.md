@@ -2,6 +2,8 @@
 
 ## Introduction
 
+NGINX means "Engine X".
+
 ### What is NGINX?
 
 NGINX is a free, open-source, high-performance HTTP server and reverse proxy, as well as an IMAP/POP3 proxy server. NGINX is known for its high performance, stability, rich feature set, simple configuration, and low resource consumption.
@@ -168,6 +170,28 @@ rewrite ^/old_path/(\w+) /new_path/$1;
 ```
 
 - The regular expression `^/old_path/(\w+)` matches URLs that start with `/old_path/` followed by one or more word characters. NGINX will rewrite the URL to `/new_path/$1`, where `$1` is the value of the first capture group in the regular expression.
+
+#### Error Pages
+
+🔗 [Custom error pages - DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-configure-nginx-to-use-custom-error-pages-on-ubuntu-22-04)
+
+NGINX can be used to define custom error pages for different HTTP status codes. Error pages are used to display a custom message to the user when an error occurs. NGINX can be used to define custom error pages for different HTTP status codes. Error pages are used to display a custom message to the user when an error occurs.
+
+```nginx
+error_page status_code /error_page.html;
+```
+
+#### Directory listing
+
+For security reasons, directory listing is disabled by default in NGINX.
+
+However, NGINX can be used to enable directory listing for a location block. Directory listing is used to display a list of files in a directory when there is no index file present. NGINX can be used to enable directory listing for a location block. Directory listing is used to display a list of files in a directory when there is no index file present.
+
+```nginx
+location /wanted_path {
+    autoindex on;
+}
+```
 
 ### Directives
 
