@@ -119,6 +119,16 @@ Status codes are issued by a server in response to a client's request made to th
 
 📖 [Guide to Network Programming Using Internet Sockets](https://beej.us/guide/bgnet/)
 
-## Structuration
+## [URL](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_URL)
 
-event loop, data structures for "requests" and "responses" and "configuration", and code to parse/generate those data structures...
+A Uniform Resource Locator (URL), colloquially termed a web address, is a reference to a web resource that specifies its location on a computer network and a mechanism for retrieving it. A URL is a specific type of Uniform Resource Identifier (URI), although many people use the two terms interchangeably.
+
+<img src="https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_URL/mdn-url-all.png" title="url-parts">
+
+```URL
+scheme:[//[user[:password]@]host[:port]][/path][?query][#fragment]
+```
+
+```URL
+http://www.example.com:80/path/to/resource?query=string#fragment
+```
